@@ -1,0 +1,56 @@
+[18192:32932:1126/221500.836:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[18192:13924:1126/221500.964:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[18192:32932:1126/221501.014:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[2020:30348:1126/221515.250:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-8905DCF615DB7C15390A750935B8B0C9 will be ignored
+[32148:25156:1126/221515.989:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32148:13920:1126/221516.212:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32148:13920:1126/221516.213:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32148:13920:1126/221516.219:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32928:29344:1126/221517.119:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[32928:29344:1126/221517.119:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[32928:29344:1126/221517.204:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[32928:29344:1126/221517.204:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18192:2944:1126/221517.325:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,5]
+[18192:32932:1126/221517.385:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[18192:32932:1126/221517.385:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[18192:32932:1126/221517.385:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[18192:32932:1126/221517.385:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[18192:2944:1126/221517.500:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,5]
+[18192:32932:1126/221517.733:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[22600:2356:1126/221517.742:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221517.847:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221517.847:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221517.848:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:2356:1126/221525.343:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:2356:1126/221525.479:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221525.545:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221525.545:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[22600:4652:1126/221525.546:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[32928:29344:1126/221526.354:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[32928:29344:1126/221527.272:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18192:32932:1126/221533.058:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[32928:29344:1126/221537.784:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[32928:29344:1126/221539.433:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[18192:32932:1126/221548.066:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221553.066:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221558.066:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221603.067:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221608.068:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221613.078:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221618.080:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221624.832:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221629.882:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221634.906:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221639.905:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221645.106:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221650.109:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221655.112:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221700.114:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221705.182:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221710.215:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221715.249:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221720.250:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[18192:32932:1126/221725.369:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[30352:9976:1126/221732.096:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[30352:9976:1126/221732.096:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[18192:32932:1126/221859.614:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.

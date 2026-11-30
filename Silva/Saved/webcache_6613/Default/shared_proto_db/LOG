@@ -1,2 +1,3 @@
-2026/11/26-22:15:07.716 8394 Creating DB C:\Users\niki_\OneDrive\Documents\Unreal Projects\Silva\Saved\webcache_6613\Default\shared_proto_db since it was missing.
-2026/11/26-22:15:07.726 8394 Reusing MANIFEST C:\Users\niki_\OneDrive\Documents\Unreal Projects\Silva\Saved\webcache_6613\Default\shared_proto_db/MANIFEST-000001
+2026/11/30-21:31:03.522 5150 Reusing MANIFEST C:\Users\niki_\OneDrive\Documents\GitHub\MMU-Y2-GAMES-PRODUCTION-PIPELINE-PROJECT\Silva\Saved\webcache_6613\Default\shared_proto_db/MANIFEST-000001
+2026/11/30-21:31:03.529 5150 Recovering log #3
+2026/11/30-21:31:03.530 5150 Reusing old log C:\Users\niki_\OneDrive\Documents\GitHub\MMU-Y2-GAMES-PRODUCTION-PIPELINE-PROJECT\Silva\Saved\webcache_6613\Default\shared_proto_db/000003.log 
