@@ -1,32 +1,14 @@
-[5632:25736:1207/200408.043:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[5632:26496:1207/200408.145:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[5632:25736:1207/200408.201:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[15988:7980:1207/200413.771:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-3AF414551BCBB428C329E066B319D553 will be ignored
-[14404:6380:1207/200414.494:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[14404:12312:1207/200414.554:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[14404:12312:1207/200414.554:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[14404:12312:1207/200414.555:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5632:20604:1207/200414.940:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
-[5632:25736:1207/200415.047:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
-[5632:25736:1207/200415.047:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
-[5632:25736:1207/200415.048:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
-[5632:25736:1207/200415.048:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
-[5632:20604:1207/200415.059:WARNING:browser_info.cc(345)] Returning a speculative frame for [10,9]
-[13356:9056:1207/200415.383:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[13356:13280:1207/200415.614:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[13356:13280:1207/200415.614:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[13356:13280:1207/200415.615:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5568:7640:1207/200416.358:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200416.360:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200416.444:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200416.446:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[13356:9056:1207/200419.439:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
-[5568:7640:1207/200424.141:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200431.208:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200435.828:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[5568:7640:1207/200439.704:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[14404:7004:1207/200624.718:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 6-A9DC844F2EA9A288AD39AA908203EDE4 will be ignored
-[5632:25736:1207/204924.289:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[5632:25736:1207/210448.466:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[5632:25736:1207/210453.646:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
-[5632:25736:1207/213509.716:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
+[10768:1112:1207/223221.980:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[10768:25200:1207/223222.029:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[10768:1112:1207/223222.059:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[30532:28264:1207/223227.860:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-066F7B608FCE1ECD85ABD78D571678E6 will be ignored
+[22860:23716:1207/223230.004:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[22860:23716:1207/223230.090:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[22860:23716:1207/223230.109:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22860:23716:1207/223230.134:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22860:23716:1207/223241.596:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[22860:23716:1207/223243.134:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22860:23716:1207/223254.404:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[22860:23716:1207/223256.210:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[10768:1112:1207/225255.452:ERROR:device_event_log_impl.cc(196)] [22:52:55.448] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[10768:1112:1207/225328.769:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
