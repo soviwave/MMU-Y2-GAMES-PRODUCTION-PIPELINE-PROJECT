@@ -1,0 +1,28 @@
+[33428:33432:1209/191205.947:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[33428:33424:1209/191206.007:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[33428:33432:1209/191206.032:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[8608:19628:1209/191211.627:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-6C6B4BD31F71CA480F7430600055324B will be ignored
+[33368:2152:1209/191214.044:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33368:2152:1209/191214.044:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[33368:2152:1209/191214.114:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33368:2152:1209/191214.117:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33368:2152:1209/191226.718:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[33368:2152:1209/191228.751:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33368:2152:1209/191237.164:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33368:2152:1209/191237.712:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33428:33432:1209/202419.096:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/202734.150:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/202759.150:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/202804.153:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203135.144:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203140.143:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203145.144:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203150.144:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203155.149:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203200.148:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203205.149:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203621.187:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/203626.187:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/205637.967:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/205643.028:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33428:33432:1209/210141.075:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
