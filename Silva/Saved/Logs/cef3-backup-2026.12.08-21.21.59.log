@@ -1,0 +1,21 @@
+[29088:27724:1208/200541.101:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[29088:11132:1208/200541.216:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[29088:27724:1208/200541.261:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[29088:27724:1208/200548.575:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[30540:10604:1208/200552.922:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-F44F8F69743FF7A31B219A6F65C1409A will be ignored
+[8856:10960:1208/200553.938:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[8856:10960:1208/200554.356:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[8856:10960:1208/200603.572:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[8856:10960:1208/200604.089:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[8856:10960:1208/200615.755:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[8856:10960:1208/200618.301:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[29088:27724:1208/203006.867:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/203011.867:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/203016.867:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/203021.867:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/203026.870:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/204117.366:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/204122.365:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/204127.367:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/204132.366:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[29088:27724:1208/212159.016:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
