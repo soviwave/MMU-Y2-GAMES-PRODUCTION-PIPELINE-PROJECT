@@ -1,0 +1,64 @@
+[12824:24028:1209/221338.752:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[12824:21452:1209/221338.943:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[12824:24028:1209/221339.049:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[12824:24028:1209/221345.975:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[30924:22368:1209/221346.838:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-4191DBA2FEB8E7E858501D37F8B648E5 will be ignored
+[33132:25668:1209/221349.116:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33132:25668:1209/221349.130:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33132:25668:1209/221349.183:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[33132:25668:1209/221349.207:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[12824:24028:1209/221350.853:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221355.863:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33132:25668:1209/221359.059:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12824:24028:1209/221400.902:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33132:25668:1209/221404.180:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12824:24028:1209/221405.923:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33132:25668:1209/221410.392:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12824:24028:1209/221410.924:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221415.946:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[33132:25668:1209/221417.078:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12824:24028:1209/221420.987:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221426.006:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221431.034:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221436.092:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221441.122:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221446.123:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221451.130:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221456.137:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221501.444:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221506.444:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221511.498:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221516.498:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221521.537:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221526.562:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221531.563:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221536.752:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221541.756:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221546.756:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221551.789:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221556.820:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221601.865:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221606.919:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221611.927:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221616.972:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221622.005:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221627.036:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221632.081:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221637.104:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221642.150:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221647.151:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221652.208:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221657.207:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221702.237:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221707.237:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221712.243:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221717.259:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221722.279:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221727.344:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221732.344:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221737.344:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221742.355:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221747.389:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/221752.430:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/223057.733:WARNING:page_discarding_helper.cc(138)] Discarding multiple pages with target (kb): 0
+[12824:24028:1209/224140.136:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
